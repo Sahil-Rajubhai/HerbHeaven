@@ -1,0 +1,45 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Logs
+logs/
+*.log
+*.out
+*.err
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+.vite/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+
+# Frontend specific
+Frontend/public/fonts/
+Frontend/public/icons/
+Frontend/public/models/
+Frontend/public/PlantsModels/
+
+# Backend uploads
+Backend/uploads/
+
+# Audio files
+*.mp3
+
+# Audio text files
+Backend/audio/plant-narrations/*.txt

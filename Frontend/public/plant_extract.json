@@ -1,0 +1,642 @@
+[
+  {
+    "id": "PLT001",
+    "scientific_name": "Ocimum tenuiflorum",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT002",
+    "scientific_name": "Zingiber officinale",
+    "part_used": "Rhizome"
+  },
+  {
+    "id": "PLT003",
+    "scientific_name": "Withania somnifera",
+    "part_used": "Roots"
+  },
+  {
+    "id": "PLT004",
+    "scientific_name": "Aloe vera",
+    "part_used": "Leaves (Gel)"
+  },
+  {
+    "id": "PLT005",
+    "scientific_name": "Phyllanthus emblica",
+    "part_used": "Fruits"
+  },
+  {
+    "id": "PLT006",
+    "scientific_name": "Centella asiatica",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT007",
+    "scientific_name": "Terminalia bellirica (Gaertn.) Roxb.",
+    "part_used": "Fruit,seed"
+  },
+  {
+    "id": "PLT008",
+    "scientific_name": "Curcuma aromatica",
+    "part_used": "Rhizome"
+  },
+  {
+    "id": "PLT009",
+    "scientific_name": "Azadirachta indica",
+    "part_used": "Leaves, Bark, Seeds"
+  },
+  {
+    "id": "PLT010",
+    "scientific_name": "Mentha piperita",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT011",
+    "scientific_name": "Lavandula angustifolia",
+    "part_used": "Flowers"
+  },
+  {
+    "id": "PLT012",
+    "scientific_name": "Rosmarinus officinalis",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT013",
+    "scientific_name": "Salvia officinalis",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT014",
+    "scientific_name": "Thymus vulgaris",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT015",
+    "scientific_name": "Allium sativum",
+    "part_used": "Bulb"
+  },
+  {
+    "id": "PLT016",
+    "scientific_name": "Echinacea purpurea",
+    "part_used": "Roots, Flowers"
+  },
+  {
+    "id": "PLT017",
+    "scientific_name": "Calendula officinalis",
+    "part_used": "Flowers"
+  },
+  {
+    "id": "PLT018",
+    "scientific_name": "Hypericum perforatum",
+    "part_used": "Flowers, Leaves"
+  },
+  {
+    "id": "PLT019",
+    "scientific_name": "Taraxacum officinale",
+    "part_used": "Leaves, Roots"
+  },
+  {
+    "id": "PLT020",
+    "scientific_name": "Matricaria chamomilla",
+    "part_used": "Flowers"
+  },
+  {
+    "id": "PLT021",
+    "scientific_name": "Mentha spicata",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT022",
+    "scientific_name": "Cymbopogon citratus",
+    "part_used": "Leaves, Stalks"
+  },
+  {
+    "id": "PLT023",
+    "scientific_name": "Aloe ferox",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT024",
+    "scientific_name": "Zingiber zerumbet",
+    "part_used": "Rhizome, Inflorescence"
+  },
+  {
+    "id": "PLT025",
+    "scientific_name": "Ricinus communis",
+    "part_used": "Seeds"
+  },
+  {
+    "id": "PLT026",
+    "scientific_name": "Althaea officinalis",
+    "part_used": "Roots, Leaves, Flowers"
+  },
+  {
+    "id": "PLT027",
+    "scientific_name": "Valeriana officinalis",
+    "part_used": "Roots"
+  },
+  {
+    "id": "PLT028",
+    "scientific_name": "Melissa officinalis",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT029",
+    "scientific_name": "Ginkgo biloba",
+    "part_used": "Leaves, Seeds"
+  },
+  {
+    "id": "PLT030",
+    "scientific_name": "Bacopa monnieri",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT031",
+    "scientific_name": "Asparagus racemosus",
+    "part_used": "Roots"
+  },
+  {
+    "id": "PLT032",
+    "scientific_name": "Tinospora cordifolia",
+    "part_used": "Stems, Leaves"
+  },
+  {
+    "id": "PLT033",
+    "scientific_name": "Trigonella foenum-graecum",
+    "part_used": "Seeds, Leaves"
+  },
+  {
+    "id": "PLT034",
+    "scientific_name": "Trachyspermum ammi",
+    "part_used": "Seeds"
+  },
+  {
+    "id": "PLT035",
+    "scientific_name": "Terminalia chebula",
+    "part_used": "Fruits"
+  },
+  {
+    "id": "PLT036",
+    "scientific_name": "Terminalia arjuna",
+    "part_used": "Bark"
+  },
+  {
+    "id": "PLT037",
+    "scientific_name": "Nigella sativa",
+    "part_used": "Seeds"
+  },
+  {
+    "id": "PLT038",
+    "scientific_name": "Rubia cordifolia",
+    "part_used": "Roots"
+  },
+  {
+    "id": "PLT039",
+    "scientific_name": "Convolvulus pluricaulis",
+    "part_used": "Whole plant"
+  },
+  {
+    "id": "PLT040",
+    "scientific_name": "Boerhavia diffusa",
+    "part_used": "Roots, Leaves"
+  },
+  {
+    "id": "PLT041",
+    "scientific_name": "Chlorophytum borivilianum",
+    "part_used": "Roots"
+  },
+  {
+    "id": "PLT042",
+    "scientific_name": "Swertia chirata",
+    "part_used": "Whole plant"
+  },
+  {
+    "id": "PLT043",
+    "scientific_name": "Pterocarpus marsupium",
+    "part_used": "Heartwood"
+  },
+  {
+    "id": "PLT044",
+    "scientific_name": "Picrorhiza kurroa",
+    "part_used": "Rhizomes"
+  },
+  {
+    "id": "PLT045",
+    "scientific_name": "Plumbago zeylanica",
+    "part_used": "Roots"
+  },
+  {
+    "id": "PLT046",
+    "scientific_name": "Eclipta prostrata",
+    "part_used": "Whole plant"
+  },
+  {
+    "id": "PLT047",
+    "scientific_name": "Moringa oleifera",
+    "part_used": "Leaves, Seeds, Pods"
+  },
+  {
+    "id": "PLT048",
+    "scientific_name": "Mesua ferrea",
+    "part_used": "Flowers, Seeds, Bark"
+  },
+  {
+    "id": "PLT049",
+    "scientific_name": "Aegle marmelos",
+    "part_used": "Fruits, Leaves, Bark"
+  },
+  {
+    "id": "PLT050",
+    "scientific_name": "Momordica charantia",
+    "part_used": "Fruits, Leaves"
+  },
+  {
+    "id": "PLT051",
+    "scientific_name": "Sida cordifolia",
+    "part_used": "Roots, Leaves, Seeds"
+  },
+  {
+    "id": "PLT052",
+    "scientific_name": "Commiphora wightii",
+    "part_used": "Gum resin"
+  },
+  {
+    "id": "PLT053",
+    "scientific_name": "Aloe barbadensis miller",
+    "part_used": "Leaves (Gel)"
+  },
+  {
+    "id": "PLT054",
+    "scientific_name": "Cinnamomum verum",
+    "part_used": "Bark"
+  },
+  {
+    "id": "PLT055",
+    "scientific_name": "Cinnamomum camphora",
+    "part_used": "Wood, Leaves"
+  },
+  {
+    "id": "PLT056",
+    "scientific_name": "Adhatoda vasica",
+    "part_used": "Leaves, Flowers, Roots"
+  },
+  {
+    "id": "PLT057",
+    "scientific_name": "Andrographis paniculata",
+    "part_used": "Whole plant"
+  },
+  {
+    "id": "PLT058",
+    "scientific_name": "Glycyrrhiza glabra",
+    "part_used": "Roots"
+  },
+  {
+    "id": "PLT059",
+    "scientific_name": "Piper longum",
+    "part_used": "Dried spikes (fruits), Roots (Piplamool)"
+  },
+  {
+    "id": "PLT060",
+    "scientific_name": "Silybum marianum",
+    "part_used": "Seeds (fruits)"
+  },
+  {
+    "id": "PLT061",
+    "scientific_name": "Panax ginseng",
+    "part_used": "Root"
+  },
+  {
+    "id": "PLT062",
+    "scientific_name": "Gymnema sylvestre",
+    "part_used": "Leaves"
+  },
+  {
+    "id": "PLT063",
+    "scientific_name": "Santalum album",
+    "part_used": "Heartwood, Essential Oil"
+  },
+  {
+    "id": "PLT064",
+    "scientific_name": "Saraca asoca",
+    "part_used": "Bark (Stem bark), Flowers, Seeds"
+  },
+  {
+    "id": "PLT065",
+    "scientific_name": "Rauvolfia serpentina",
+    "part_used": "Roots"
+  },
+  {
+    "id": "PLT066",
+    "scientific_name": "Elettaria cardamomum",
+    "part_used": "Seeds, Seed Pods"
+  },
+  {
+    "id": "PLT067",
+    "scientific_name": "Acorus calamus",
+    "part_used": "Rhizome"
+  },
+  {
+    "id": "PLT068",
+    "scientific_name": "Coriandrum sativum",
+    "part_used": "Fruits (Seeds), Fresh Leaves"
+  },
+  {
+    "id": "PLT069",
+    "scientific_name": "Foeniculum vulgare",
+    "part_used": "Seeds (Fruits), Roots, Leaves"
+  },
+  {
+    "id": "PLT070",
+    "scientific_name": "Vitex negundo",
+    "part_used": "Leaves, Roots, Seeds"
+  },
+  {
+    "id": "PLT071",
+    "scientific_name": "Cassia fistula",
+    "part_used": "Fruit Pulp, Bark, Leaves"
+  },
+  {
+    "id": "PLT072",
+    "scientific_name": "Syzygium aromaticum",
+    "part_used": "Dried Flower Buds, Essential Oil"
+  },
+  {
+    "id": "PLT073",
+    "scientific_name": "Myristica fragrans",
+    "part_used": "Dried Seed (Nutmeg), Aril (Mace)"
+  },
+  {
+    "id": "PLT074",
+    "scientific_name": "Butea monosperma",
+    "part_used": "Flowers, Seeds, Bark, Gum (Kamarkas)"
+  },
+  {
+    "id": "PLT075",
+    "scientific_name": "Piper nigrum",
+    "part_used": "Dried Fruits (Peppercorns)"
+  },
+  {
+    "id": "PLT076",
+    "scientific_name": "Sida rhombifolia",
+    "part_used": "Roots, eaves"
+  },
+  {
+    "id": "PLT077",
+    "scientific_name": "Tribulus terrestris",
+    "part_used": "Fruits, Roots"
+  },
+  {
+    "id": "PLT078",
+    "scientific_name": "Hygrophila auriculata",
+    "part_used": "Seeds, Roots,Whole plant"
+  },
+  {
+    "id": "PLT079",
+    "scientific_name": "Sesbania grandiflora",
+    "part_used": "Leaves, Flowers, Bark, Roots"
+  },
+  {
+    "id": "PLT080",
+    "scientific_name": "Ficus religiosa",
+    "part_used": "Bark, Leaves, Tender Shoots, Fruits"
+  },
+  {
+    "id": "PLT081",
+    "scientific_name": "Ficus benghalensis",
+    "part_used": "Bark, Leaves, Milky Latex, Aerial Roots"
+  },
+  {
+    "id": "PLT082",
+    "scientific_name": "Hibiscus rosa-sinensis",
+    "part_used": "Flowers ,Leaves"
+  },
+  {
+    "id": "PLT083",
+    "scientific_name": "Rosa damascena",
+    "part_used": "Fresh Petals ,Essential Oil (Attar)"
+  },
+  {
+    "id": "PLT084",
+    "scientific_name": "Crocus sativus",
+    "part_used": "Dried Stigmas"
+  },
+  {
+    "id": "PLT085",
+    "scientific_name": "Avena sativa",
+    "part_used": "Seeds (Grains), Straw, Green/Milky Oats"
+  },
+  {
+    "id": "PLT086",
+    "scientific_name": "Urtica dioica",
+    "part_used": "Leaves, Roots, Seeds"
+  },
+  {
+    "id": "PLT087",
+    "scientific_name": "Crataegus monogyna",
+    "part_used": "Berries (Hawes), Flowers, Leaves"
+  },
+  {
+    "id": "PLT088",
+    "scientific_name": "Astragalus propinquus",
+    "part_used": "Dried Root"
+  },
+  {
+    "id": "PLT089",
+    "scientific_name": "Sambucus nigra",
+    "part_used": "Berries (ripe) , Flowers"
+  },
+  {
+    "id": "PLT090",
+    "scientific_name": "Passiflora incarnata",
+    "part_used": "Leaves, Flowers,Stems"
+  },
+  {
+    "id": "PLT091",
+    "scientific_name": "Scutellaria lateriflora",
+    "part_used": "leaves, stems"
+  },
+  {
+    "id": "PLT092",
+    "scientific_name": "Verbascum thapsus",
+    "part_used": "Leaves, Flowers,Roots"
+  },
+  {
+    "id": "PLT093",
+    "scientific_name": "Plantago ovata",
+    "part_used": "Seed Husk (Sat-Isabgol),Seeds"
+  },
+  {
+    "id": "PLT094",
+    "scientific_name": "Tanacetum parthenium",
+    "part_used": "Dried Leaves , Flowers"
+  },
+  {
+    "id": "PLT095",
+    "scientific_name": "Arnica montana",
+    "part_used": "Flower Heads"
+  },
+  {
+    "id": "PLT096",
+    "scientific_name": "Hamamelis virginiana",
+    "part_used": "Bark, Leaves,Twigs"
+  },
+  {
+    "id": "PLT097",
+    "scientific_name": "Symphytum officinale",
+    "part_used": "Root ,Leaves"
+  },
+  {
+    "id": "PLT098",
+    "scientific_name": "Arctium lappa",
+    "part_used": "Roots, Seeds, Leaves"
+  },
+  {
+    "id": "PLT099",
+    "scientific_name": "Hydrastis canadensis",
+    "part_used": "Dried Rhizome ,Roots"
+  },
+  {
+    "id": "PLT100",
+    "scientific_name": "Achillea millefolium",
+    "part_used": "Leaves ,Flowers"
+  },
+  {
+    "id": "PLT101",
+    "scientific_name": "Apium graveolens",
+    "part_used": "Seeds (Fruits), Roots,  Stems"
+  },
+  {
+    "id": "PLT102",
+    "scientific_name": "Capsicum annuum",
+    "part_used": "Dried Fruit, Seeds"
+  },
+  {
+    "id": "PLT103",
+    "scientific_name": "Carica papaya",
+    "part_used": "Fruits, Leaves, Seeds, Milky Latex"
+  },
+  {
+    "id": "PLT104",
+    "scientific_name": "Carthamus tinctorius",
+    "part_used": "Flowers (Florets), Seeds (Oil), Leaves"
+  },
+  {
+    "id": "PLT105",
+    "scientific_name": "Centaurium erythraea",
+    "part_used": "Leaves , Flowers"
+  },
+  {
+    "id": "PLT106",
+    "scientific_name": "Chelidonium majus",
+    "part_used": "Milky Latex"
+  },
+  {
+    "id": "PLT107",
+    "scientific_name": "Chrysanthemum morifolium",
+    "part_used": "Flower Heads (Dried)"
+  },
+  {
+    "id": "PLT108",
+    "scientific_name": "Cimicifuga racemosa",
+    "part_used": "Dried Rhizome ,Roots"
+  },
+  {
+    "id": "PLT109",
+    "scientific_name": "Cinchona officinalis",
+    "part_used": "Dried Bark (Quill or Ground)"
+  },
+  {
+    "id": "PLT110",
+    "scientific_name": "Cirsium arvense",
+    "part_used": "Roots, Leaves,Flower heads"
+  },
+  {
+    "id": "PLT111",
+    "scientific_name": "Citrus limon",
+    "part_used": "Fruit (Juice), Peel (Zest), Essential Oil"
+  },
+  {
+    "id": "PLT112",
+    "scientific_name": "Coffea arabica",
+    "part_used": "Dried Roasted Seeds (Beans)"
+  },
+  {
+    "id": "PLT113",
+    "scientific_name": "Cola nitida",
+    "part_used": "Dried Seeds (Nuts)"
+  },
+  {
+    "id": "PLT114",
+    "scientific_name": "Convallaria majalis",
+    "part_used": "Dried Flowers ,Leaves"
+  },
+  {
+    "id": "PLT115",
+    "scientific_name": "Coptis chinensis",
+    "part_used": "Dried Rhizome (Rootstock)"
+  },
+  {
+    "id": "PLT116",
+    "scientific_name": "Cucurbita pepo",
+    "part_used": "Seeds (Pepitas), Fruit Pulp, Leaves"
+  },
+  {
+    "id": "PLT117",
+    "scientific_name": "Cupressus sempervirens",
+    "part_used": "Cones (Galbuli), Leaves, Essential Oil"
+  },
+  {
+    "id": "PLT118",
+    "scientific_name": "Datura stramonium",
+    "part_used": "Seeds, Leaves,Roots"
+  },
+  {
+    "id": "PLT119",
+    "scientific_name": "Digitalis purpurea",
+    "part_used": "Dried Leaves (collected in the second year)"
+  },
+  {
+    "id": "PLT120",
+    "scientific_name": "Dioscorea villosa",
+    "part_used": "Dried Rhizome , Roots"
+  },
+  {
+    "id": "PLT121",
+    "scientific_name": "Ephedra sinica",
+    "part_used": "Dried Green Stems (Herba)"
+  },
+  {
+    "id": "PLT122",
+    "scientific_name": "Eucalyptus globulus",
+    "part_used": "Fresh or Dried Leaves , Essential Oil"
+  },
+  {
+    "id": "PLT123",
+    "scientific_name": "Euphrasia officinalis",
+    "part_used": "Leaves, Flowers, Stems"
+  },
+  {
+    "id": "PLT124",
+    "scientific_name": "Fragaria vesca",
+    "part_used": "Leaves, Roots, Ripe Fruit"
+  },
+  {
+    "id": "PLT125",
+    "scientific_name": "Fraxinus excelsior",
+    "part_used": "Dried Bark , Leaves"
+  },
+  {
+    "id": "PLT126",
+    "scientific_name": "Fucus vesiculosus",
+    "part_used": "Dried Thallus (Whole plant)"
+  },
+  {
+    "id": "PLT127",
+    "scientific_name": "Fumaria officinalis",
+    "part_used": "Dried Aerial parts (collected during flowering)"
+  },
+  {
+    "id": "PLT128",
+    "scientific_name": "Galium aparine",
+    "part_used": "Dried or Fresh Aerial Parts"
+  }
+]

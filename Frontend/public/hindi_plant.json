@@ -1,0 +1,2976 @@
+{
+  "plants": [
+    {
+      "plant_id": "PLT001",
+      "scientific_name": "Ocimum tenuiflorum",
+      "common_names": [
+        "पवित्र तुलसी",
+        "तुलसी",
+        "पवित्र तुलसी"
+      ],
+      "family": "Lamiaceae",
+      "genus": "Ocimum",
+      "description": {
+        "size": "आमतौर पर 60 सेमी (2 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भारतीय उपमहाद्वीप",
+        "preferred_climate": "गर्म, उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु.",
+        "soil_requirements": "अच्छी जल निकासी वाली, उपजाऊ मिट्टी से भरपूर जैविक पदार्थ.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "अनुकूलनकारी",
+          "एंटीऑक्सीडेंट",
+          "सूजनरोधी",
+          "प्रतिरक्षा नियामक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है श्वसन विकार, तनाव, और प्रतिरक्षा बढ़ाना.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है सर्दी-जुकाम, श्वसन समस्याएं, और पाचन विकार.",
+          "siddha": "के लिए प्रयोग किया जाता है का उपचार बुखार, सर्दी-जुकाम, और के रूप में कायाकल्प टॉनिक."
+        },
+        "part_used": "पत्तियाँ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "यूजेनॉल",
+          "रोसमारिनिक एसिड",
+          "ल्यूटोलिन",
+          "अर्सोलिक एसिड"
+        ],
+        "health_benefits": [
+          "में मदद करता है तनाव से राहत और समर्थन करता है प्रतिरक्षा कार्य.",
+          "बढ़ावा देता है श्वसन स्वास्थ्य और से लड़ता है संक्रमण.",
+          "के रूप में कार्य करता है an सूजनरोधी और एंटीऑक्सीडेंट."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "कैप्सूल",
+          "टिंचर",
+          "आवश्यक तेल"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT002",
+      "scientific_name": "Zingiber officinale",
+      "common_names": [
+        "अदरक",
+        "अदरक"
+      ],
+      "family": "Zingiberaceae",
+      "genus": "Zingiber",
+      "description": {
+        "size": " 1 मीटर (3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "दक्षिण पूर्व एशिया",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु उच्च के साथ नमity.",
+        "soil_requirements": "दोमट, अच्छी जल निकासी वाली मिट्टी से भरपूर जैविक पदार्थ.",
+        "sunlight_needs": "आंशिक से पूर्ण छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "मतली रोधी",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट",
+          "पाचन सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है पाचन समस्याएं, मतली, और श्वसन विकार.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन समस्याएं, मतली, और सर्दी-जुकाम.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार खांसी, और सर्दी-जुकाम."
+        },
+        "part_used": "प्रकंद"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "जिंजरोल",
+          "शोगाओल",
+          "जिंजीबेरीन",
+          "बिसाबोलीन"
+        ],
+        "health_benefits": [
+          "कम करता है मतली और उल्टी.",
+          "समर्थन करता है पाचन स्वास्थ्य और कम करता है सूजन.",
+          "के रूप में कार्य करता है an एंटीऑक्सीडेंट और helps fight संक्रमण."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "चाय",
+          "अर्क"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT003",
+      "scientific_name": "Withania somnifera",
+      "common_names": [
+        "अश्वगंधा",
+        "भारतीय जिनसेंग",
+        "विंटर चेरी"
+      ],
+      "family": "Solanaceae",
+      "genus": "Withania",
+      "description": {
+        "size": "आमतौर पर 1.5 मीटर (5 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भारत, मध्य पूर्व और अफ्रीका के कुछ भाग",
+        "preferred_climate": "शुष्क और subउष्णकटिबंधीय regions.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली, or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "अनुकूलनकारी",
+          "तनाव रोधी",
+          "सूजनरोधी",
+          "प्रतिरक्षा वर्धक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है कम करना तनाव, boosting ऊर्जा, और में सुधार प्रतिरक्षा.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है joint दर्द, श्वसन विकार, और थकान.",
+          "siddha": "Prescribed for शक्तिening the body और में सुधार जीवन शक्ति."
+        },
+        "part_used": "जड़ें"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "विथेनोलाइड्स",
+          "एल्कलॉइड्स",
+          "सैपोनिन",
+          "स्टेरॉयडल लैक्टोन"
+        ],
+        "health_benefits": [
+          "कम करता है stress और चिंता.",
+          "बढ़ाता है immunity और improves physical strength.",
+          "समर्थन करता है संज्ञानात्मक कार्य और energy levels."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT004",
+      "scientific_name": "Aloe vera",
+      "common_names": [
+        "एलोवेरा",
+        "घृतकुमारी"
+      ],
+      "family": "Asphodelaceae",
+      "genus": "Aloe",
+      "description": {
+        "size": "आमतौर पर 60-100 सेमी (2-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "अरब प्रायद्वीप, लेकिन विश्वव्यापी रूप से खेती की जाती है।",
+        "preferred_climate": "गर्म, शुष्क to semi-शुष्क जलवायु.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "शांतिदायक",
+          "उपचारक",
+          "नमी प्रदान करने वाला",
+          "सूजनरोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है त्वचा की स्थिति, जलन, और पाचन समस्याएं.",
+          "unani": "के लिए प्रयोग किया जाता है घाव भरना, त्वचा स्वास्थ्य, और के रूप में laxative.",
+          "siddha": "के लिए प्रयोग किया जाता है का उपचार कब्ज, skin ailments, और बढ़ाना digestion."
+        },
+        "part_used": "पत्तियाँ (जेल)"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "एलोइन",
+          "एलो-इमोडिन",
+          "पॉलीसेकेराइड्स",
+          "विटामिन A, C, E"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है skin उपचार और कम करता है सूजन.",
+          "Moisturizes और शांत करता है dry skin.",
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है constipation."
+        ],
+        "dosage_forms": [
+          "जेल",
+          "रस",
+          "कैप्सूल",
+          "क्रीम"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT005",
+      "scientific_name": "Phyllanthus emblica",
+      "common_names": [
+        "आंवला",
+        "आंवला"
+      ],
+      "family": "Phyllanthaceae",
+      "genus": "Phyllanthus",
+      "description": {
+        "size": "आमतौर पर 8-18 मीटर (26-60 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भारत और दक्षिण पूर्व एशिया",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "एंटीऑक्सीडेंट",
+          "सूजनरोधी",
+          "प्रतिरक्षा नियामक",
+          "पाचन सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है में सुधार प्रतिरक्षा, digestion, और त्वचा स्वास्थ्य.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन समस्याएं, respiratory conditions, और त्वचा विकार.",
+          "siddha": "के लिए प्रयोग किया जाता है शक्तिening hair, त्वचा स्वास्थ्य, और overall जीवन शक्ति."
+        },
+        "part_used": "फल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "विटामिन सी",
+          "गैलिक एसिड",
+          "एलाजिक एसिड",
+          "फ्लेवोनोइड्स"
+        ],
+        "health_benefits": [
+          "बढ़ाता है immunity और से लड़ता है oxidative stress.",
+          "समर्थन करता है पाचन स्वास्थ्य और त्वचा स्वास्थ्य.",
+          "बढ़ावा देता है hair growth और overall vitality."
+        ],
+        "dosage_forms": [
+          "रस",
+          "पाउडर",
+          "कैप्सूल",
+          "अर्क"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT006",
+      "scientific_name": "Centella asiatica",
+      "common_names": [
+        "गोटू कोला",
+        "एशियाई पेनीवॉर्ट",
+        "भारतीय पेनीवॉर्ट"
+      ],
+      "family": "Apiaceae",
+      "genus": "Centella",
+      "description": {
+        "size": " 20 सेमी (8 inches) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "एशिया, विशेष रूप से भारत, चीन और दक्षिण पूर्व एशिया",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु.",
+        "soil_requirements": "Moist, अच्छी जल निकासी वाली मिट्टी से भरपूर जैविक पदार्थ.",
+        "sunlight_needs": "आंशिक छाया से पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "संज्ञान वर्धक",
+          "सूजनरोधी",
+          "घाव भरने वाला",
+          "चिंता रोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है में सुधार स्मृति, कम करना चिंता, और बढ़ाना घाव भरना.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है त्वचा विकार, improve रक्त संचार, और enhance मस्तिष्क कार्य.",
+          "siddha": "के लिए प्रयोग किया जाता है का उपचार त्वचा की स्थिति, boosting संज्ञानात्मक कार्य, और कम करना चिंता."
+        },
+        "part_used": "पत्तियाँ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "एशियाटिकोसाइड",
+          "मेडेकासोसाइड",
+          "एशियाटिक एसिड",
+          "मेडेकासिक एसिड"
+        ],
+        "health_benefits": [
+          "बढ़ाता है संज्ञानात्मक कार्य और स्मृति.",
+          "बढ़ावा देता है घाव भरना और कम करता है सूजन.",
+          "कम करता है चिंता और improves mental clarity."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "कैप्सूल",
+          "टिंचर",
+          "क्रीम"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT007",
+      "scientific_name": "Terminalia bellirica (Gaertn.) Roxb.",
+      "common_names": [
+        "बहेड़ा",
+        "बहेड़ा",
+        "बहेड़ा",
+        "बहेड़ा"
+      ],
+      "family": "Combretaceae",
+      "genus": "Terminalia",
+      "description": {
+        "size": "एक बड़ा वृक्ष, आमतौर पर 10-30 मीटर (30-100 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भारतीय उपमहाद्वीप और दक्षिण पूर्व एशिया (भारत, नेपाल, श्रीलंका, मलेशिया, इंडोनेशिया)।",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु.",
+        "soil_requirements": "Flourishes in अच्छी जल निकासी वाली, गहरी, दोमट, or रेतीली-loam मिट्टीs. जलभराव सहन नहीं करती.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "कफ निस्सारक",
+          "रेचक",
+          "कसैला",
+          "रोगाणुरोधी",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "Primarily के लिए प्रयोग किया जाता है balancing the **Kapha** और **Vata** doshas. Key for श्वसन समस्याएं (खांसी, दमा), नेत्र विकार, और के रूप में component of Triphala for विषहरण और digestion.",
+          "unani": "के लिए प्रयोग किया जाता है digestive, respiratory, और eye conditions.",
+          "siddha": "के लिए प्रयोग किया जाता है respiratory और यकृत की स्थिति, और general health promotion."
+        },
+        "part_used": "फल (छिलका/गूदा) और बीज का तेल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "Tannins (e.g., gallic acid, ellagic acid, chebulagic acid)",
+          "फ्लेवोनोइड्स",
+          "बीटा-सिटोस्टेरॉल",
+          "सैपोनिन",
+          "एथिल गैलेट"
+        ],
+        "health_benefits": [
+          "समर्थन करता है श्वसन स्वास्थ्य by helping to clear excess mucus.",
+          "बढ़ावा देता है पाचन स्वास्थ्य with mild laxative और astringent effects.",
+          "Assists in विषहरण और is beneficial for यकृत स्वास्थ्य.",
+          "Maintains eye और hair health."
+        ],
+        "dosage_forms": [
+          "Powder (churna)",
+          "कैप्सूल",
+          "गोलियाँ",
+          "आसव",
+          "Oil (from seeds)"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT008",
+      "scientific_name": "Curcuma aromatica",
+      "common_names": [
+        "जंगली हल्दी",
+        "जंगली हल्दी"
+      ],
+      "family": "Zingiberaceae",
+      "genus": "Curcuma",
+      "description": {
+        "size": " 1 मीटर (3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "दक्षिण एशिया, विशेष रूप से भारत और दक्षिण पूर्व एशिया",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु उच्च के साथ नमity.",
+        "soil_requirements": "दोमट, अच्छी जल निकासी वाली मिट्टी से भरपूर जैविक पदार्थ.",
+        "sunlight_needs": "आंशिक से पूर्ण छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "सूजनरोधी",
+          "रोगाणुरोधी",
+          "एंटीऑक्सीडेंट",
+          "Skin healing"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है त्वचा की देखभाल, घाव भरना, और के रूप में natural antiseptic.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है त्वचा की स्थिति और for general health और wellness.",
+          "siddha": "के लिए प्रयोग किया जाता है त्वचा की स्थिति, पाचन स्वास्थ्य, और श्वसन समस्याएं."
+        },
+        "part_used": "प्रकंद"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "करक्यूमिनोइड्स",
+          "टर्मेरोन्स",
+          "कपूर",
+          "सिनेओल"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है त्वचा स्वास्थ्य और उपचार.",
+          "के रूप में कार्य करता है a प्राकृतिक antiseptic और सूजनरोधी.",
+          "समर्थन करता है overall health और wellness."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "लेप",
+          "अर्क",
+          "मलहम"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT09",
+      "scientific_name": "Azadirachta indica",
+      "common_names": [
+        "नीम",
+        "भारतीय बकायन"
+      ],
+      "family": "Meliaceae",
+      "genus": "Azadirachta",
+      "description": {
+        "size": "आमतौर पर 15-20 मीटर (50-65 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भारतीय उपमहाद्वीप",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली loam मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "रोगाणुरोधी",
+          "ऐंटिफंगल",
+          "सूजनरोधी",
+          "विषहरण"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है त्वचा की स्थिति, विषहरण, और प्रतिरक्षा बढ़ाना.",
+          "unani": "के लिए प्रयोग किया जाता है का उपचार त्वचा विकार, श्वसन समस्याएं, और के रूप में रक्त शोधक.",
+          "siddha": "के लिए प्रयोग किया जाता है का उपचार त्वचा की स्थिति, बुखारs, और के रूप मेंn समग्र स्वास्थ्य tonic."
+        },
+        "part_used": "पत्तियाँ, छाल, बीज"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "अजाडिरेक्टिन",
+          "निंबिन",
+          "निंबिडिन",
+          "क्वेरसेटिन"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है त्वचा स्वास्थ्य और से लड़ता है संक्रमण.",
+          "के रूप में कार्य करता है a प्राकृतिक pesticide और insect repellent.",
+          "समर्थन करता है प्रतिरक्षा कार्य और विषहरण."
+        ],
+        "dosage_forms": [
+          "तेल",
+          "पाउडर",
+          "कैप्सूल",
+          "Teas"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT010",
+      "scientific_name": "Mentha piperita",
+      "common_names": [
+        "पुदीना",
+        "पुदीना"
+      ],
+      "family": "Lamiaceae",
+      "genus": "Mentha",
+      "description": {
+        "size": " 30-90 सेमी (1-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "यूरोप और मध्य पूर्व, अब विश्वव्यापी रूप से खेती की जाती है।",
+        "preferred_climate": "शीतोष्ण जलवायु with moderate नमity.",
+        "soil_requirements": "Moist, अच्छी जल निकासी वाली मिट्टी से भरपूर जैविक पदार्थ.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "पाचन सहायक",
+          "सूजनरोधी",
+          "रोगाणुरोधी",
+          "शीतल"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है पाचन समस्याएं, सिरदर्द, और श्वसन समस्याएं.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है अपच, मतली, और सर्दी-जुकाम.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार सर्दी-जुकाम, और कम करना दर्द."
+        },
+        "part_used": "पत्तियाँ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "मेन्थॉल",
+          "मेन्थोन",
+          "मेन्थोफ्यूरान",
+          "लिमोनीन"
+        ],
+        "health_benefits": [
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है indigestion.",
+          "के रूप में कार्य करता है a प्राकृतिक pain reliever और कम करता है सूजन.",
+          "प्रदान करता है a cooling sensation और से राहत देता है respiratory congestion."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "तेल",
+          "कैप्सूल",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT011",
+      "scientific_name": "Lavandula angustifolia",
+      "common_names": [
+        "लैवेंडर",
+        "अंग्रेजी लैवेंडर"
+      ],
+      "family": "Lamiaceae",
+      "genus": "Lavandula",
+      "description": {
+        "size": " 60-90 सेमी (2-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भूमध्यसागरीय क्षेत्र, अब शीतोष्ण जलवायु में व्यापक रूप से खेती की जाती है।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or बजरी वाली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "आरामदायक",
+          "चिंतानाशक",
+          "सूजनरोधी",
+          "रोगाणुरोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है calming the mind, कम करना तनाव, और बढ़ावा देना sleep.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है चिंता, सिरदर्द, और अनिद्रा.",
+          "siddha": "के लिए प्रयोग किया जाता है का उपचार तनाव, में सुधार sleep, और कम करना सूजन."
+        },
+        "part_used": "फूल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "लिनालूल",
+          "लिनेलिल एसीटेट",
+          "कपूर",
+          "सिनेओल"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है relaxation और कम करता है चिंता.",
+          "समर्थन करता है नींद और alleviates insomnia.",
+          "के रूप में कार्य करता है an सूजनरोधी और रोगाणुरोधी agent."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "तेल",
+          "कैप्सूल",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT012",
+      "scientific_name": "Rosmarinus officinalis",
+      "common_names": [
+        "रोज़मेरी"
+      ],
+      "family": "Lamiaceae",
+      "genus": "Rosmarinus",
+      "description": {
+        "size": " 1.5 मीटर (5 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भूमध्यसागरीय क्षेत्र, अब शीतोष्ण जलवायु में व्यापक रूप से खेती की जाती है।",
+        "preferred_climate": "गर्म, शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "संज्ञान वर्धक",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट",
+          "रोगाणुरोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है बढ़ाना स्मृति, में सुधार digestion, और relieving दर्द.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है सिरदर्द, पाचन समस्याएं, और श्वसन समस्याएं.",
+          "siddha": "के लिए प्रयोग किया जाता है cognitive support, पाचन स्वास्थ्य, और कम करना सूजन."
+        },
+        "part_used": "पत्तियाँ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "रोसमारिनिक एसिड",
+          "कार्नोसिक एसिड",
+          "कपूर",
+          "सिनेओल"
+        ],
+        "health_benefits": [
+          "बढ़ाता है संज्ञानात्मक कार्य और स्मृति.",
+          "समर्थन करता है पाचन स्वास्थ्य और कम करता है सूजन.",
+          "के रूप में कार्य करता है an एंटीऑक्सीडेंट और रोगाणुरोधी agent."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "तेल",
+          "कैप्सूल",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT013",
+      "scientific_name": "Salvia officinalis",
+      "common_names": [
+        "सेज",
+        "सामान्य सेज"
+      ],
+      "family": "Lamiaceae",
+      "genus": "Salvia",
+      "description": {
+        "size": " 60-100 सेमी (2-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भूमध्यसागरीय क्षेत्र, अब शीतोष्ण जलवायु में व्यापक रूप से खेती की जाती है।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "रोगाणुरोधी",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट",
+          "संज्ञान वर्धक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है श्वसन समस्याएं, पाचन समस्याएं, और cognitive support.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है सर्दी-जुकाम, sore throats, और पाचन विकार.",
+          "siddha": "के लिए प्रयोग किया जाता है का उपचार श्वसन समस्याएं, में सुधार digestion, और बढ़ाना स्मृति."
+        },
+        "part_used": "पत्तियाँ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "थुजोन",
+          "कपूर",
+          "सिनेओल",
+          "रोसमारिनिक एसिड"
+        ],
+        "health_benefits": [
+          "के रूप में कार्य करता है a प्राकृतिक रोगाणुरोधी और सूजनरोधी agent.",
+          "समर्थन करता है श्वसन स्वास्थ्य और कम करता है sore throats.",
+          "बढ़ाता है संज्ञानात्मक कार्य और स्मृति."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "तेल",
+          "कैप्सूल",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT014",
+      "scientific_name": "Thymus vulgaris",
+      "common_names": [
+        "अजवायन के फूल",
+        "सामान्य अजवायन"
+      ],
+      "family": "Lamiaceae",
+      "genus": "Thymus",
+      "description": {
+        "size": " 20-30 सेमी (8-12 inches) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भूमध्यसागरीय क्षेत्र, अब शीतोष्ण जलवायु में व्यापक रूप से खेती की जाती है।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "रोगाणुरोधी",
+          "एंटीसेप्टिक",
+          "कफ निस्सारक",
+          "पाचन सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है श्वसन समस्याएं, पाचन समस्याएं, और त्वचा की स्थिति.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है सर्दी-जुकाम, खांसी, और पाचन विकार.",
+          "siddha": "के लिए प्रयोग किया जाता है श्वसन स्वास्थ्य, में सुधार digestion, और का उपचार त्वचा की स्थिति."
+        },
+        "part_used": "पत्तियाँ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "थाइमोल",
+          "कार्वाक्रोल",
+          "सिनेओल",
+          "रोसमारिनिक एसिड"
+        ],
+        "health_benefits": [
+          "के रूप में कार्य करता है a प्राकृतिक रोगाणुरोधी और antiseptic agent.",
+          "समर्थन करता है श्वसन स्वास्थ्य और से राहत देता है coughs.",
+          "बढ़ावा देता है पाचन स्वास्थ्य और कम करता है indigestion."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "तेल",
+          "कैप्सूल",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT015",
+      "scientific_name": "Allium sativum",
+      "common_names": [
+        "लहसुन"
+      ],
+      "family": "Amaryllidaceae",
+      "genus": "Allium",
+      "description": {
+        "size": " 60-90 सेमी (2-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "मध्य एशिया, अब विश्वव्यापी रूप से खेती की जाती है।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "रोगाणुरोधी",
+          "एंटीवायरल",
+          "हृदय रक्षक",
+          "सूजनरोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है हृदय स्वास्थ्य, श्वसन समस्याएं, और immune support.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है संक्रमण, श्वसन समस्याएं, और पाचन विकार.",
+          "siddha": "के लिए प्रयोग किया जाता है हृदय स्वास्थ्य, प्रतिरक्षा बढ़ाना, और का उपचार संक्रमण."
+        },
+        "part_used": "कंद"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "एलिसिन",
+          "एस-एलिल सिस्टीन",
+          "डाइएलिल डाइसल्फाइड",
+          "सैपोनिन"
+        ],
+        "health_benefits": [
+          "के रूप में कार्य करता है a प्राकृतिक रोगाणुरोधी और एंटीवायरल agent.",
+          "समर्थन करता है cardiovascular health और lowers cholesterol.",
+          "बढ़ाता है प्रतिरक्षा कार्य और कम करता है सूजन."
+        ],
+        "dosage_forms": [
+          "लौंग",
+          "तेल",
+          "कैप्सूल",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT016",
+      "scientific_name": "Echinacea purpurea",
+      "common_names": [
+        "एकिनेसिया",
+        "बैंगनी कोनफ्लावर"
+      ],
+      "family": "Asteraceae",
+      "genus": "Echinacea",
+      "description": {
+        "size": " 60-120 सेमी (2-4 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "उत्तरी अमेरिका, अब विश्वव्यापी रूप से खेती की जाती है।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "प्रतिरक्षा नियामक",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट",
+          "एंटीवायरल"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है प्रतिरक्षा बढ़ाना, का उपचार सर्दी-जुकाम, और कम करना सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है respiratory संक्रमण, wounds, और त्वचा की स्थिति.",
+          "siddha": "के लिए प्रयोग किया जाता है प्रतिरक्षा बढ़ाना, कम करना सूजन, और का उपचार संक्रमण."
+        },
+        "part_used": "जड़ें, फूल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "अल्कामाइड्स",
+          "चिकोरिक एसिड",
+          "पॉलीसेकेराइड्स",
+          "फ्लेवोनोइड्स"
+        ],
+        "health_benefits": [
+          "बढ़ाता है प्रतिरक्षा कार्य और कम करता है the duration of colds.",
+          "के रूप में कार्य करता है an सूजनरोधी और एंटीऑक्सीडेंट agent.",
+          "समर्थन करता है त्वचा स्वास्थ्य और घाव भरना."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "कैप्सूल",
+          "टिंचर",
+          "तेल"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT017",
+      "scientific_name": "Calendula officinalis",
+      "common_names": [
+        "गेंदा",
+        "गेंदा"
+      ],
+      "family": "Asteraceae",
+      "genus": "Calendula",
+      "description": {
+        "size": " 30-60 सेमी (1-2 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "दक्षिणी यूरोप, अब विश्वव्यापी रूप से खेती की जाती है।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "सूजनरोधी",
+          "एंटीसेप्टिक",
+          "घाव भरने वाला",
+          "एंटीऑक्सीडेंट"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है त्वचा की स्थिति, घाव भरना, और पाचन स्वास्थ्य.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है skin संक्रमण, wounds, और पाचन विकार.",
+          "siddha": "के लिए प्रयोग किया जाता है का उपचार त्वचा की स्थिति, बढ़ावा देना घाव भरना, और कम करना सूजन."
+        },
+        "part_used": "फूल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "फ्लेवोनोइड्स",
+          "सैपोनिन",
+          "कैरोटीनॉयड्स",
+          "ट्राइटरपीन्स"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है घाव भरना और कम करता है सूजन.",
+          "के रूप में कार्य करता है a प्राकृतिक antiseptic और एंटीऑक्सीडेंट.",
+          "समर्थन करता है त्वचा स्वास्थ्य और कम करता है the risk of संक्रमण."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "तेल",
+          "क्रीम",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT018",
+      "scientific_name": "Hypericum perforatum",
+      "common_names": [
+        "सेंट जॉन वॉर्ट"
+      ],
+      "family": "Hypericaceae",
+      "genus": "Hypericum",
+      "description": {
+        "size": " 30-90 सेमी (1-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "यूरोप, अब विश्वव्यापी शीतोष्ण क्षेत्रों में प्राकृतिक।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or बजरी वाली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "Antidepressant",
+          "सूजनरोधी",
+          "एंटीवायरल",
+          "घाव भरने वाला"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार depression, चिंता, और nerve दर्द.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है mood disorders, wounds, और त्वचा की स्थिति.",
+          "siddha": "के लिए प्रयोग किया जाता है mental health support, कम करना सूजन, और का उपचार संक्रमण."
+        },
+        "part_used": "फूल, पत्तियाँ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "हाइपेरिसिन",
+          "हाइपरफोरिन",
+          "फ्लेवोनोइड्स",
+          "टैनिन"
+        ],
+        "health_benefits": [
+          "समर्थन करता है mental health और alleviates symptoms of depression.",
+          "के रूप में कार्य करता है an सूजनरोधी और एंटीवायरल agent.",
+          "बढ़ावा देता है घाव भरना और कम करता है the risk of संक्रमण."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "तेल",
+          "कैप्सूल",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT019",
+      "scientific_name": "Taraxacum officinale",
+      "common_names": [
+        "सिंहपर्णी"
+      ],
+      "family": "Asteraceae",
+      "genus": "Taraxacum",
+      "description": {
+        "size": " 10-30 सेमी (4-12 inches) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "यूरोप और एशिया, अब विश्वव्यापी शीतोष्ण क्षेत्रों में प्राकृतिक।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "मूत्रवर्धक",
+          "विषहरण",
+          "पाचन सहायक",
+          "सूजनरोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है यकृत स्वास्थ्य, विषहरण, और में सुधार digestion.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन विकार, यकृत की स्थिति, और skin problems.",
+          "siddha": "के लिए प्रयोग किया जाता है यकृत स्वास्थ्य, विषहरण, और का उपचार सूजन."
+        },
+        "part_used": "पत्तियाँ, जड़ें"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "टैराक्सासिन",
+          "इनुलिन",
+          "सेस्क्विटर्पीन लैक्टोन",
+          "फ्लेवोनोइड्स"
+        ],
+        "health_benefits": [
+          "समर्थन करता है यकृत स्वास्थ्य और बढ़ावा देता है विषहरण.",
+          "के रूप में कार्य करता है a प्राकृतिक diuretic और digestive aid.",
+          "कम करता है सूजन और समर्थन करता है त्वचा स्वास्थ्य."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "कैप्सूल",
+          "टिंचर",
+          "साग"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT020",
+      "scientific_name": "Matricaria chamomilla",
+      "common_names": [
+        "कैमोमाइल",
+        "जर्मन कैमोमाइल"
+      ],
+      "family": "Asteraceae",
+      "genus": "Matricaria",
+      "description": {
+        "size": " 30-60 सेमी (1-2 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "यूरोप और पश्चिमी एशिया, अब विश्वव्यापी शीतोष्ण क्षेत्रों में प्राकृतिक।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "आरामदायक",
+          "पाचन सहायक",
+          "सूजनरोधी",
+          "ऐंठन रोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है calming the mind, में सुधार digestion, और कम करना सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन विकार, चिंता, और त्वचा की स्थिति.",
+          "siddha": "के लिए प्रयोग किया जाता है बढ़ावा देना relaxation, पाचन स्वास्थ्य, और का उपचार सूजन."
+        },
+        "part_used": "फूल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "एपिजेनिन",
+          "बिसाबोलोल",
+          "कैमाजुलीन",
+          "फ्लेवोनोइड्स"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है relaxation और कम करता है चिंता.",
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है indigestion.",
+          "के रूप में कार्य करता है an सूजनरोधी और antispasmodic agent."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "तेल",
+          "कैप्सूल",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT021",
+      "scientific_name": "Mentha spicata",
+      "common_names": [
+        "पहाड़ी पुदीना",
+        "सामान्य पुदीना"
+      ],
+      "family": "Lamiaceae",
+      "genus": "Mentha",
+      "description": {
+        "size": " 30-90 सेमी (1-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "यूरोप और एशिया, अब विश्वव्यापी शीतोष्ण क्षेत्रों में प्राकृतिक।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "पाचन सहायक",
+          "ऐंठन रोधी",
+          "सूजनरोधी",
+          "रोगाणुरोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है पाचन समस्याएं, श्वसन स्वास्थ्य, और relieving दर्द.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है अपच, सर्दी-जुकाम, और सिरदर्द.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार श्वसन समस्याएं, और कम करना दर्द."
+        },
+        "part_used": "पत्तियाँ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "कार्वोन",
+          "लिमोनीन",
+          "मेन्थोन",
+          "रोसमारिनिक एसिड"
+        ],
+        "health_benefits": [
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है indigestion.",
+          "के रूप में कार्य करता है a प्राकृतिक antispasmodic और pain reliever.",
+          "प्रदान करता है रोगाणुरोधी और सूजनरोधी लाभ."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "तेल",
+          "कैप्सूल",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT022",
+      "scientific_name": "Cymbopogon citratus",
+      "common_names": [
+        "नींबू घास"
+      ],
+      "family": "Poaceae",
+      "genus": "Cymbopogon",
+      "description": {
+        "size": " 1-2 मीटर (3-6 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "दक्षिण एशिया, अब विश्वव्यापी उष्णकटिबंधीय और उपोष्णकटिबंधीय क्षेत्रों में खेती की जाती है।",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "पाचन सहायक",
+          "एंटीऑक्सीडेंट",
+          "सूजनरोधी",
+          "रोगाणुरोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है पाचन समस्याएं, बुखार reduction, और श्वसन स्वास्थ्य.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है अपच, सर्दी-जुकाम, और सिरदर्द.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार सर्दी-जुकाम, और कम करना दर्द."
+        },
+        "part_used": "Leaves, Stalks"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "सिट्रल",
+          "मायर्सीन",
+          "लिमोनीन",
+          "जेरानियोल"
+        ],
+        "health_benefits": [
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है indigestion.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और सूजनरोधी agent.",
+          "प्रदान करता है रोगाणुरोधी और antifungal लाभ."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "तेल",
+          "कैप्सूल",
+          "टिंचर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT023",
+      "scientific_name": "Aloe ferox",
+      "common_names": [
+        "कड़वा एलोवेरा",
+        "केप एलो"
+      ],
+      "family": "Asphodelaceae",
+      "genus": "Aloe",
+      "description": {
+        "size": " 2-3 मीटर (6-10 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "दक्षिण अफ्रीका, विशेष रूप से केप क्षेत्र।",
+        "preferred_climate": "शुष्क to semi-शुष्क जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or पथरीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "रेचक",
+          "घाव भरने वाला",
+          "सूजनरोधी",
+          "त्वचा शांतिदायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है पाचन समस्याएं, घाव भरना, और त्वचा की देखभाल.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है कब्ज, त्वचा की स्थिति, और सूजन.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार त्वचा की स्थिति, और बढ़ावा देना घाव भरना."
+        },
+        "part_used": "पत्तियाँ (जेल लेटेक्स)"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "एलोइन",
+          "एलो-इमोडिन",
+          "एंथ्राक्विनोन्स",
+          "पॉलीसेकेराइड्स"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है घाव भरना और शांत करता है skin irritation.",
+          "के रूप में कार्य करता है a प्राकृतिक laxative और समर्थन करता है पाचन स्वास्थ्य.",
+          "कम करता है सूजन और प्रदान करता है एंटीऑक्सीडेंट लाभ."
+        ],
+        "dosage_forms": [
+          "जेल",
+          "लेटेक्स",
+          "कैप्सूल",
+          "क्रीम"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT024",
+      "scientific_name": "Zingiber zerumbet",
+      "common_names": [
+        "शैम्पू अदरक",
+        "कड़वा अदरक"
+      ],
+      "family": "Zingiberaceae",
+      "genus": "Zingiber",
+      "description": {
+        "size": " 1-2 मीटर (3-6 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "दक्षिण पूर्व एशिया, अब विश्वव्यापी उष्णकटिबंधीय क्षेत्रों में प्राकृतिक।",
+        "preferred_climate": "उष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "Moist, अच्छी जल निकासी वाली, दोमट मिट्टी.",
+        "sunlight_needs": "आंशिक छाया से पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "सूजनरोधी",
+          "पाचन सहायक",
+          "त्वचा शांतिदायक",
+          "बालों की देखभाल"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है पाचन समस्याएं, सूजन, और त्वचा की देखभाल.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन विकार, त्वचा की स्थिति, और सूजन.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार त्वचा की स्थिति, और बढ़ावा देना बालों का स्वास्थ्य."
+        },
+        "part_used": "प्रकंद, पुष्पक्रम"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "जेरम्बोन",
+          "जिंजरोल",
+          "शोगाओल",
+          "टेरपेन्स"
+        ],
+        "health_benefits": [
+          "कम करता है सूजन और समर्थन करता है पाचन स्वास्थ्य.",
+          "शांत करता है skin irritation और बढ़ावा देता है hair health.",
+          "प्रदान करता है एंटीऑक्सीडेंट और रोगाणुरोधी लाभ."
+        ],
+        "dosage_forms": [
+          "रस",
+          "कैप्सूल",
+          "टिंचर",
+          "मलहम"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT025",
+      "scientific_name": "Ricinus communis",
+      "common_names": [
+        "अरंडी",
+        "अरंडी का पौधा",
+        "अरंडी का पौधा"
+      ],
+      "family": "Euphorbiaceae",
+      "genus": "Ricinus",
+      "description": {
+        "size": " 2-5 मीटर (6-16 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "अफ्रीका, अब विश्वव्यापी उष्णकटिबंधीय और उपोष्णकटिबंधीय क्षेत्रों में प्राकृतिक।",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "रेचक",
+          "सूजनरोधी",
+          "त्वचा की देखभाल",
+          "बालों की देखभाल"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है पाचन समस्याएं, त्वचा की देखभाल, और hair care.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है कब्ज, त्वचा की स्थिति, और सूजन.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार त्वचा की स्थिति, और बढ़ावा देना बालों का विकास."
+        },
+        "part_used": "बीज (तेल)"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "रिसिनोलेइक एसिड",
+          "रिसिन",
+          "लिनोलेइक एसिड",
+          "ओलिक एसिड"
+        ],
+        "health_benefits": [
+          "के रूप में कार्य करता है a प्राकृतिक laxative और समर्थन करता है पाचन स्वास्थ्य.",
+          "शांत करता है skin irritation और बढ़ावा देता है hair growth.",
+          "प्रदान करता है सूजनरोधी और रोगाणुरोधी लाभ."
+        ],
+        "dosage_forms": [
+          "तेल",
+          "कैप्सूल",
+          "क्रीम",
+          "मलहम"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT026",
+      "scientific_name": "Althaea officinalis",
+      "common_names": [
+        "खतमी"
+      ],
+      "family": "Malvaceae",
+      "genus": "Althaea",
+      "description": {
+        "size": " 1-2 मीटर (3-6 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "यूरोप, पश्चिमी एशिया और उत्तरी अफ्रीका, अब विश्वव्यापी शीतोष्ण क्षेत्रों में खेती की जाती है।",
+        "preferred_climate": "शीतोष्ण जलवायु with नम, well-drained soil.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "शांतिदायक",
+          "सूजनरोधी",
+          "कफ निस्सारक",
+          "पाचन सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है soothing sore throats, में सुधार digestion, और कम करना सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है श्वसन समस्याएं, पाचन विकार, और त्वचा की स्थिति.",
+          "siddha": "के लिए प्रयोग किया जाता है बढ़ावा देना श्वसन स्वास्थ्य, पाचन स्वास्थ्य, और का उपचार सूजन."
+        },
+        "part_used": "जड़ें, पत्तियाँ, फूल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "म्यूसिलेज",
+          "फ्लेवोनोइड्स",
+          "पेक्टिन",
+          "पॉलीसेकेराइड्स"
+        ],
+        "health_benefits": [
+          "शांत करता है sore throats और कम करता है सूजन.",
+          "बढ़ावा देता है respiratory और पाचन स्वास्थ्य.",
+          "प्रदान करता है शांतिदायक और उपचार लाभ for the skin."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "कैप्सूल",
+          "टिंचर",
+          "मलहम"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT027",
+      "scientific_name": "Valeriana officinalis",
+      "common_names": [
+        "तगर"
+      ],
+      "family": "Caprifoliaceae",
+      "genus": "Valeriana",
+      "description": {
+        "size": " 1-1.5 मीटर (3-5 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "यूरोप और एशिया, अब विश्वव्यापी शीतोष्ण क्षेत्रों में खेती की जाती है।",
+        "preferred_climate": "शीतोष्ण जलवायु with नम, well-drained soil.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "शामक",
+          "आरामदायक",
+          "ऐंठन रोधी",
+          "नींद सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है बढ़ावा देना relaxation, में सुधार sleep, और relieving muscle spasms.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है चिंता, अनिद्रा, और पाचन विकार.",
+          "siddha": "के लिए प्रयोग किया जाता है बढ़ावा देना relaxation, में सुधार sleep, और का उपचार muscle spasms."
+        },
+        "part_used": "जड़ें"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "वेलेरेनिक एसिड",
+          "वेलेरेनोल",
+          "आइसोवेलेरिक एसिड",
+          "फ्लेवोनोइड्स"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है relaxation और कम करता है चिंता.",
+          "के रूप में कार्य करता है a प्राकृतिक नींद aid और antispasmodic.",
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है muscle tension."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "कैप्सूल",
+          "टिंचर",
+          "मलहम"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT028",
+      "scientific_name": "Melissa officinalis",
+      "common_names": [
+        "नींबू बाम"
+      ],
+      "family": "Lamiaceae",
+      "genus": "Melissa",
+      "description": {
+        "size": " 60-90 सेमी (2-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "Southern Europe, now widely cultivated in temperate regions worldwide.",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "शांत करने वाला",
+          "एंटीवायरल",
+          "ऐंठन रोधी",
+          "पाचन सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है calming the mind, में सुधार digestion, और का उपचार viral संक्रमण.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है चिंता, अनिद्रा, और पाचन विकार.",
+          "siddha": "के लिए प्रयोग किया जाता है बढ़ावा देना relaxation, में सुधार digestion, और का उपचार viral संक्रमण."
+        },
+        "part_used": "पत्तियाँ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "सिट्रल",
+          "रोसमारिनिक एसिड",
+          "जेरानियोल",
+          "फ्लेवोनोइड्स"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है relaxation और कम करता है चिंता.",
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है indigestion.",
+          "प्रदान करता है एंटीवायरल और antispasmodic लाभ."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "कैप्सूल",
+          "टिंचर",
+          "तेल"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT029",
+      "scientific_name": "Ginkgo biloba",
+      "common_names": [
+        "जिन्कगो",
+        "मेडनहेयर वृक्ष"
+      ],
+      "family": "Ginkgoaceae",
+      "genus": "Ginkgo",
+      "description": {
+        "size": " 20-35 मीटर (65-115 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "चीन, अब विश्वव्यापी रूप से खेती की जाती है।",
+        "preferred_climate": "शीतोष्ण जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "संज्ञान वर्धक",
+          "एंटीऑक्सीडेंट",
+          "रक्त संचार उत्तेजक",
+          "सूजनरोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है बढ़ाना स्मृति, में सुधार रक्त संचार, और कम करना सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है cognitive decline, circulatory disorders, और श्वसन समस्याएं.",
+          "siddha": "के लिए प्रयोग किया जाता है cognitive support, में सुधार रक्त संचार, और कम करना सूजन."
+        },
+        "part_used": "पत्तियाँ, बीज"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "फ्लेवोनोइड्स",
+          "टेरपेनोइड्स",
+          "गिंकगोलाइड्स",
+          "बिलोबालाइड"
+        ],
+        "health_benefits": [
+          "बढ़ाता है संज्ञानात्मक कार्य और स्मृति.",
+          "समर्थन करता है circulatory health और कम करता है सूजन.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और सूजनरोधी agent."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "कैप्सूल",
+          "टिंचर",
+          "मलहम"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT030",
+      "scientific_name": "Bacopa monnieri",
+      "common_names": [
+        "ब्राह्मी",
+        "जल ब्राह्मी"
+      ],
+      "family": "Plantaginaceae",
+      "genus": "Bacopa",
+      "description": {
+        "size": " 20-30 सेमी (8-12 inches) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भारत, दक्षिण पूर्व एशिया और ऑस्ट्रेलिया, अब विश्वव्यापी रूप से खेती की जाती है।",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु with नम soil.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "संज्ञान वर्धक",
+          "एंटीऑक्सीडेंट",
+          "सूजनरोधी",
+          "अनुकूलनकारी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है बढ़ाना स्मृति, कम करना तनाव, और में सुधार संज्ञानात्मक कार्य.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है cognitive decline, चिंता, और epilepsy.",
+          "siddha": "के लिए प्रयोग किया जाता है boosting स्मृति, का उपचार mental disorders, और कम करना सूजन."
+        },
+        "part_used": "पत्तियाँ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "बैकोसाइड्स",
+          "ब्राह्मीन",
+          "हर्पेस्टिन",
+          "फ्लेवोनोइड्स"
+        ],
+        "health_benefits": [
+          "बढ़ाता है संज्ञानात्मक कार्य और स्मृति.",
+          "कम करता है चिंता और stress.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और सूजनरोधी agent."
+        ],
+        "dosage_forms": [
+          "चाय",
+          "कैप्सूल",
+          "टिंचर",
+          "पाउडर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT031",
+      "scientific_name": "Asparagus racemosus",
+      "common_names": [
+        "शतावरी",
+        "जंगली शतावरी"
+      ],
+      "family": "Asparagaceae",
+      "genus": "Asparagus",
+      "description": {
+        "size": " 1-2 मीटर (3-6 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "भारत, श्रीलंका और नेपाल, अब अन्य उष्णकटिबंधीय और उपोष्णकटिबंधीय क्षेत्रों में खेती की जाती है।",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट मिट्टी से भरपूर जैविक पदार्थ.",
+        "sunlight_needs": "आंशिक छाया से पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "अनुकूलनकारी",
+          "कायाकल्प",
+          "प्रतिरक्षा नियामक",
+          "एंटीऑक्सीडेंट"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है महिला प्रजनन स्वास्थ्य, प्रतिरक्षा बढ़ाना, और बढ़ावा देना जीवन शक्ति.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है reproductive disorders, gastrointestinal issues, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है का उपचार प्रजनन स्वास्थ्य issues, बढ़ाना प्रतिरक्षा, और बढ़ावा देना overall well-being."
+        },
+        "part_used": "जड़ें"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "सैपोनिन",
+          "शतावरिन I-IV",
+          "एल्कलॉइड्स",
+          "फ्लेवोनोइड्स"
+        ],
+        "health_benefits": [
+          "समर्थन करता है female reproductive health और hormonal balance.",
+          "बढ़ाता है प्रतिरक्षा कार्य और कम करता है stress.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और adaptogen."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT032",
+      "scientific_name": "Tinospora cordifolia",
+      "common_names": [
+        "गिलोय",
+        "गुडूची"
+      ],
+      "family": "Menispermaceae",
+      "genus": "Tinospora",
+      "description": {
+        "size": " 3-4 मीटर (10-13 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India, now widely distributed across tropical regions.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "आंशिक छाया से पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "प्रतिरक्षा नियामक",
+          "ज्वरनाशक",
+          "सूजनरोधी",
+          "अनुकूलनकारी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है प्रतिरक्षा बढ़ाना, का उपचार बुखार, और कम करना सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है chronic बुखार, पाचन विकार, और श्वसन समस्याएं.",
+          "siddha": "के लिए प्रयोग किया जाता है बढ़ाना प्रतिरक्षा, का उपचार बुखार, और बढ़ावा देना overall well-being."
+        },
+        "part_used": "Stems, Leaves"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "एल्कलॉइड्स",
+          "Glycosides",
+          "Steroids",
+          "फ्लेवोनोइड्स"
+        ],
+        "health_benefits": [
+          "बढ़ाता है प्रतिरक्षा कार्य और समर्थन करता है overall health.",
+          "कम करता है fever और सूजन.",
+          "के रूप में कार्य करता है a प्राकृतिक adaptogen और एंटीऑक्सीडेंट."
+        ],
+        "dosage_forms": [
+          "रस",
+          "पाउडर",
+          "काढ़ा",
+          "कैप्सूल"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT033",
+      "scientific_name": "Trigonella foenum-graecum",
+      "common_names": [
+        "मेथी",
+        "मेथी"
+      ],
+      "family": "Fabaceae",
+      "genus": "Trigonella",
+      "description": {
+        "size": " 60-90 सेमी (2-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "Mediterranean region, now widely cultivated in India and other parts of the world.",
+        "preferred_climate": "शीतोष्ण to उष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "पाचन सहायक",
+          "Lactagogue",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है पाचन समस्याएं, boosting lactation, और कम करना सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन विकार, श्वसन समस्याएं, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, बढ़ाना lactation, और बढ़ावा देना समग्र स्वास्थ्य."
+        },
+        "part_used": "Seeds, Leaves"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "सैपोनिन",
+          "फ्लेवोनोइड्स",
+          "एल्कलॉइड्स",
+          "Steroidal saponins"
+        ],
+        "health_benefits": [
+          "समर्थन करता है पाचन स्वास्थ्य और कम करता है सूजन.",
+          "बढ़ाता है lactation in nursing mothers.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और सूजनरोधी agent."
+        ],
+        "dosage_forms": [
+          "Seeds",
+          "पाउडर",
+          "कैप्सूल",
+          "Leaves"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT034",
+      "scientific_name": "Trachyspermum ammi",
+      "common_names": [
+        "अजवाइन",
+        "अजवाइन",
+        "Cuban-oregano"
+      ],
+      "family": "Apiaceae",
+      "genus": "Trachyspermum",
+      "description": {
+        "size": " 60-90 सेमी (2-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India and Iran, now widely cultivated in India and other parts of the world.",
+        "preferred_climate": "शीतोष्ण to उष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "पाचन सहायक",
+          "Carminative",
+          "रोगाणुरोधी",
+          "ऐंठन रोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है पाचन समस्याएं, colic, और श्वसन समस्याएं.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन विकार, श्वसन समस्याएं, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार श्वसन समस्याएं, और कम करना spasms."
+        },
+        "part_used": "बीज"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "थाइमोल",
+          "टेरपेनोइड्स",
+          "फ्लेवोनोइड्स",
+          "Glycosides"
+        ],
+        "health_benefits": [
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है indigestion.",
+          "के रूप में कार्य करता है a प्राकृतिक carminative और antispasmodic agent.",
+          "प्रदान करता है रोगाणुरोधी और सूजनरोधी लाभ."
+        ],
+        "dosage_forms": [
+          "Seeds",
+          "तेल",
+          "Water",
+          "पाउडर"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT035",
+      "scientific_name": "Terminalia chebula",
+      "common_names": [
+        "हरड़",
+        "हरीतकी"
+      ],
+      "family": "Combretaceae",
+      "genus": "Terminalia",
+      "description": {
+        "size": " 15-30 मीटर (50-100 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "South Asia, including India, Nepal, and Sri Lanka.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "रेचक",
+          "पाचन सहायक",
+          "विषहरण",
+          "एंटीऑक्सीडेंट"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है पाचन समस्याएं, विषहरण, और बढ़ावा देना longevity.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन विकार, श्वसन समस्याएं, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, detoxifying the body, और बढ़ावा देना समग्र स्वास्थ्य."
+        },
+        "part_used": "फल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "टैनिन",
+          "फ्लेवोनोइड्स",
+          "गैलिक एसिड",
+          "एलाजिक एसिड"
+        ],
+        "health_benefits": [
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है constipation.",
+          "Detoxifies the body और बढ़ावा देता है longevity.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और सूजनरोधी agent."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT036",
+      "scientific_name": "Terminalia arjuna",
+      "common_names": [
+        "अर्जुन",
+        "अर्जुन वृक्ष"
+      ],
+      "family": "Combretaceae",
+      "genus": "Terminalia",
+      "description": {
+        "size": " 20-25 मीटर (65-80 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "South Asia, particularly India and Sri Lanka.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "हृदय रक्षक",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट",
+          "कसैला"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है हृदय स्वास्थ्य, का उपचार cardiovascular diseases, और बढ़ावा देना overall well-being.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है heart conditions, श्वसन समस्याएं, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार हृदय स्वास्थ्य, कम करना सूजन, और बढ़ावा देना longevity."
+        },
+        "part_used": "छाल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "टैनिन",
+          "फ्लेवोनोइड्स",
+          "अर्जुनोलिक एसिड",
+          "सैपोनिन"
+        ],
+        "health_benefits": [
+          "समर्थन करता है heart health और strengthens the cardiovascular system.",
+          "कम करता है सूजन और oxidative stress.",
+          "के रूप में कार्य करता है a प्राकृतिक astringent और एंटीऑक्सीडेंट."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT037",
+      "scientific_name": "Nigella sativa",
+      "common_names": [
+        "कलौंजी",
+        "काला जीरा"
+      ],
+      "family": "Ranunculaceae",
+      "genus": "Nigella",
+      "description": {
+        "size": " 30-60 सेमी (1-2 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "Southwest Asia, now widely cultivated in India, the Middle East, and other regions.",
+        "preferred_climate": "शीतोष्ण to उष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट",
+          "प्रतिरक्षा नियामक",
+          "पाचन सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है प्रतिरक्षा बढ़ाना, का उपचार श्वसन समस्याएं, और बढ़ावा देना digestion.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन विकार, श्वसन समस्याएं, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है बढ़ाना प्रतिरक्षा, में सुधार digestion, और का उपचार respiratory conditions."
+        },
+        "part_used": "बीज"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "थायमोक्विनोन",
+          "Nigellone",
+          "थाइमोल",
+          "सैपोनिन"
+        ],
+        "health_benefits": [
+          "बढ़ाता है प्रतिरक्षा कार्य और समर्थन करता है overall health.",
+          "कम करता है सूजन और oxidative stress.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और digestive aid."
+        ],
+        "dosage_forms": [
+          "Seeds",
+          "तेल",
+          "पाउडर",
+          "कैप्सूल"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT038",
+      "scientific_name": "Rubia cordifolia",
+      "common_names": [
+        "मंजिष्ठा",
+        "भारतीय मजीठ"
+      ],
+      "family": "Rubiaceae",
+      "genus": "Rubia",
+      "description": {
+        "size": " 1-2 मीटर (3-6 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India, Southeast Asia, and parts of Africa.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "आंशिक छाया से पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "विषहरण",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट",
+          "Skin health"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है detoxifying the blood, में सुधार त्वचा स्वास्थ्य, और का उपचार सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है त्वचा विकार, पाचन समस्याएं, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार त्वचा स्वास्थ्य, detoxifying the body, और बढ़ावा देना overall well-being."
+        },
+        "part_used": "जड़ें"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "एंथ्राक्विनोन्स",
+          "Rubiadin",
+          "पर्पुरिन",
+          "एल्कलॉइड्स"
+        ],
+        "health_benefits": [
+          "Detoxifies the blood और बढ़ावा देता है healthy skin.",
+          "कम करता है सूजन और oxidative stress.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और सूजनरोधी agent."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "काढ़ा",
+          "लेप",
+          "कैप्सूल"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT039",
+      "scientific_name": "Convolvulus pluricaulis",
+      "common_names": [
+        "शंखपुष्पी",
+        "Aloe Weed"
+      ],
+      "family": "Convolvulaceae",
+      "genus": "Convolvulus",
+      "description": {
+        "size": " 30-60 सेमी (1-2 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India and Southeast Asia.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "संज्ञान वर्धक",
+          "चिंतानाशक",
+          "एंटीऑक्सीडेंट",
+          "स्नायु टॉनिक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है बढ़ाना स्मृति, कम करना चिंता, और में सुधार संज्ञानात्मक कार्य.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है cognitive decline, चिंता, और epilepsy.",
+          "siddha": "के लिए प्रयोग किया जाता है boosting स्मृति, का उपचार mental disorders, और कम करना तनाव."
+        },
+        "part_used": "पूरा पौधा"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "एल्कलॉइड्स",
+          "Glycosides",
+          "फ्लेवोनोइड्स",
+          "टैनिन"
+        ],
+        "health_benefits": [
+          "बढ़ाता है संज्ञानात्मक कार्य और स्मृति.",
+          "कम करता है चिंता और stress.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और nervine tonic."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT040",
+      "scientific_name": "Boerhavia diffusa",
+      "common_names": [
+        "पुनर्नवा",
+        "पुनर्नवा"
+      ],
+      "family": "Nyctaginaceae",
+      "genus": "Boerhavia",
+      "description": {
+        "size": " 30-60 सेमी (1-2 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India and tropical regions worldwide.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "मूत्रवर्धक",
+          "सूजनरोधी",
+          "Liver tonic",
+          "एंटीऑक्सीडेंट"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार kidney और liver disorders, बढ़ावा देना समग्र स्वास्थ्य.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है urinary tract संक्रमण, liver disorders, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार kidney function, detoxifying the liver, और बढ़ावा देना overall well-being."
+        },
+        "part_used": "Roots, Leaves"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "एल्कलॉइड्स",
+          "फ्लेवोनोइड्स",
+          "सैपोनिन",
+          "Steroids"
+        ],
+        "health_benefits": [
+          "समर्थन करता है kidney और यकृत स्वास्थ्य.",
+          "के रूप में कार्य करता है a प्राकृतिक diuretic और सूजनरोधी agent.",
+          "बढ़ावा देता है विषहरण और overall well-being."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT041",
+      "scientific_name": "Chlorophytum borivilianum",
+      "common_names": [
+        "सफेद मूसली",
+        "सफेद मूसली"
+      ],
+      "family": "Asparagaceae",
+      "genus": "Chlorophytum",
+      "description": {
+        "size": " 30-45 सेमी (12-18 inches) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India, particularly in the tropical and subtropical regions.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली loam मिट्टी से भरपूर जैविक पदार्थ.",
+        "sunlight_needs": "आंशिक छाया से पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "कामोत्तेजक",
+          "प्रतिरक्षा नियामक",
+          "अनुकूलनकारी",
+          "कायाकल्प"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है बढ़ाना जीवन शक्ति, प्रतिरक्षा बढ़ाना, और का उपचार sexual disorders.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है sexual dysfunction, general debility, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार sexual health, बढ़ाना जीवन शक्ति, और बढ़ावा देना overall well-being."
+        },
+        "part_used": "जड़ें"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "सैपोनिन",
+          "एल्कलॉइड्स",
+          "पॉलीसेकेराइड्स",
+          "Steroids"
+        ],
+        "health_benefits": [
+          "बढ़ाता है vitality और sexual health.",
+          "बढ़ाता है प्रतिरक्षा कार्य और समर्थन करता है overall health.",
+          "के रूप में कार्य करता है a प्राकृतिक adaptogen और rejuvenative agent."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT042",
+      "scientific_name": "Swertia chirata",
+      "common_names": [
+        "चिरायता",
+        "चिरायता"
+      ],
+      "family": "Gentianaceae",
+      "genus": "Swertia",
+      "description": {
+        "size": " 60-120 सेमी (2-4 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "Himalayan region, particularly India, Nepal, and Bhutan.",
+        "preferred_climate": "शीतोष्ण to subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "आंशिक छाया से पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "ज्वरनाशक",
+          "पाचन सहायक",
+          "सूजनरोधी",
+          "Liver tonic"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार बुखार, पाचन समस्याएं, और liver disorders.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है बुखार, पाचन विकार, और के रूप में liver tonic.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार बुखार, और बढ़ावा देना यकृत स्वास्थ्य."
+        },
+        "part_used": "पूरा पौधा"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "स्वर्टियामरिन",
+          "अमरोजेंटिन",
+          "फ्लेवोनोइड्स",
+          "Xanthones"
+        ],
+        "health_benefits": [
+          "कम करता है fever और समर्थन करता है पाचन स्वास्थ्य.",
+          "बढ़ावा देता है यकृत स्वास्थ्य और विषहरण.",
+          "के रूप में कार्य करता है a प्राकृतिक सूजनरोधी और एंटीऑक्सीडेंट."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT043",
+      "scientific_name": "Pterocarpus marsupium",
+      "common_names": [
+        "विजयसार",
+        "विजयसार"
+      ],
+      "family": "Fabaceae",
+      "genus": "Pterocarpus",
+      "description": {
+        "size": " 30 मीटर (100 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India, Nepal, and Sri Lanka.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "Antidiabetic",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट",
+          "हृदय रक्षक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार मधुमेह, cardiovascular diseases, और बढ़ावा देना समग्र स्वास्थ्य.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है मधुमेह, पाचन विकार, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है managing मधुमेह, में सुधार हृदय स्वास्थ्य, और कम करना सूजन."
+        },
+        "part_used": "अंतःकाष्ठ"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "टेरोस्टिलबीन",
+          "Epicatechin",
+          "Marsupsin",
+          "टैनिन"
+        ],
+        "health_benefits": [
+          "Helps manage blood sugar levels और समर्थन करता है heart health.",
+          "कम करता है सूजन और oxidative stress.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और सूजनरोधी agent."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT044",
+      "scientific_name": "Picrorhiza kurroa",
+      "common_names": [
+        "कुटकी",
+        "कुटकी"
+      ],
+      "family": "Plantaginaceae",
+      "genus": "Picrorhiza",
+      "description": {
+        "size": " 15-30 सेमी (6-12 inches) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "Himalayan region, particularly in India, Nepal, and Tibet.",
+        "preferred_climate": "शीतोष्ण to subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "आंशिक छाया से पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "Liver tonic",
+          "प्रतिरक्षा नियामक",
+          "सूजनरोधी",
+          "पाचन सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार liver disorders, में सुधार digestion, और प्रतिरक्षा बढ़ाना.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है यकृत की स्थिति, पाचन विकार, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है बढ़ावा देना यकृत स्वास्थ्य, में सुधार digestion, और बढ़ाना प्रतिरक्षा."
+        },
+        "part_used": "Rhizomes"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "Picrosides",
+          "कुटकोसाइड",
+          "Apocynin",
+          "Androsin"
+        ],
+        "health_benefits": [
+          "समर्थन करता है यकृत स्वास्थ्य और बढ़ावा देता है विषहरण.",
+          "बढ़ाता है प्रतिरक्षा कार्य और कम करता है सूजन.",
+          "के रूप में कार्य करता है a प्राकृतिक digestive aid और सूजनरोधी agent."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT045",
+      "scientific_name": "Plumbago zeylanica",
+      "common_names": [
+        "चित्रक",
+        "चित्रक"
+      ],
+      "family": "Plumbaginaceae",
+      "genus": "Plumbago",
+      "description": {
+        "size": " 1-2 मीटर (3-6 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India and Southeast Asia.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "पाचन सहायक",
+          "सूजनरोधी",
+          "Liver tonic",
+          "Carminative"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार liver disorders, और कम करना सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन विकार, यकृत की स्थिति, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है बढ़ावा देना पाचन स्वास्थ्य, में सुधार liver function, और कम करना सूजन."
+        },
+        "part_used": "जड़ें"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "प्लम्बैगिन",
+          "टैनिन",
+          "फ्लेवोनोइड्स",
+          "Steroids"
+        ],
+        "health_benefits": [
+          "समर्थन करता है पाचन स्वास्थ्य और बढ़ावा देता है liver function.",
+          "कम करता है सूजन और oxidative stress.",
+          "के रूप में कार्य करता है a प्राकृतिक digestive aid और carminative."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT046",
+      "scientific_name": "Eclipta prostrata",
+      "common_names": [
+        "भृंगराज",
+        "भृंगराज"
+      ],
+      "family": "Asteraceae",
+      "genus": "Eclipta",
+      "description": {
+        "size": " 30-60 सेमी (1-2 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India and other tropical regions worldwide.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "Moist, अच्छी जल निकासी वाली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "Hair tonic",
+          "Liver tonic",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है बढ़ावा देना बालों का विकास, का उपचार liver disorders, और कम करना सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है hair loss, यकृत की स्थिति, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार बालों का स्वास्थ्य, बढ़ावा देना liver function, और कम करना सूजन."
+        },
+        "part_used": "पूरा पौधा"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "वेडेलोलैक्टोन",
+          "Ecliptine",
+          "फ्लेवोनोइड्स",
+          "एल्कलॉइड्स"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है hair growth और improves hair health.",
+          "समर्थन करता है यकृत स्वास्थ्य और विषहरण.",
+          "के रूप में कार्य करता है a प्राकृतिक सूजनरोधी और एंटीऑक्सीडेंट."
+        ],
+        "dosage_forms": [
+          "तेल",
+          "पाउडर",
+          "कैप्सूल",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT047",
+      "scientific_name": "Moringa oleifera",
+      "common_names": [
+        "सहजन",
+        "सहजन"
+      ],
+      "family": "Moringaceae",
+      "genus": "Moringa",
+      "description": {
+        "size": " 10-12 मीटर (33-40 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India and the Himalayan foothills, now widely cultivated in tropical and subtropical regions worldwide.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "Nutrient-rich",
+          "एंटीऑक्सीडेंट",
+          "सूजनरोधी",
+          "विषहरण"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है में सुधार समग्र स्वास्थ्य, प्रतिरक्षा बढ़ाना, और का उपचार सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है malnutrition, पाचन विकार, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है बढ़ावा देना overall well-being, विषहरण, और कम करना सूजन."
+        },
+        "part_used": "Leaves, Seeds, Pods"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "विटामिन A, C, E",
+          "Calcium",
+          "Potassium",
+          "फ्लेवोनोइड्स"
+        ],
+        "health_benefits": [
+          "Rich in nutrients, समर्थन करता है overall health और well-being.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और सूजनरोधी agent.",
+          "बढ़ावा देता है विषहरण और बढ़ाता है प्रतिरक्षा कार्य."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "तेल",
+          "कैप्सूल",
+          "Fresh/Dried"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT048",
+      "scientific_name": "Mesua ferrea",
+      "common_names": [
+        "नागकेसर",
+        "Ironwood Tree"
+      ],
+      "family": "Calophyllaceae",
+      "genus": "Mesua",
+      "description": {
+        "size": " 30 मीटर (100 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India, Sri Lanka, and Southeast Asia.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "रोगाणुरोधी",
+          "सूजनरोधी",
+          "कसैला",
+          "पाचन सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार पाचन विकार, त्वचा की स्थिति, और श्वसन समस्याएं.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है respiratory conditions, पाचन विकार, और के रूप मेंn antimicrobial agent.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, का उपचार त्वचा की स्थिति, और कम करना सूजन."
+        },
+        "part_used": "Flowers, Seeds, Bark"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "Mesuol",
+          "Friedelin",
+          "टैनिन",
+          "सैपोनिन"
+        ],
+        "health_benefits": [
+          "के रूप में कार्य करता है a प्राकृतिक रोगाणुरोधी और सूजनरोधी agent.",
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है indigestion.",
+          "बढ़ावा देता है त्वचा स्वास्थ्य और कम करता है सूजन."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "तेल",
+          "कैप्सूल",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT049",
+      "scientific_name": "Aegle marmelos",
+      "common_names": [
+        "बेल",
+        "बेल"
+      ],
+      "family": "Rutaceae",
+      "genus": "Aegle",
+      "description": {
+        "size": " 12-15 मीटर (40-50 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India, now widely cultivated in Southeast Asia.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "पाचन सहायक",
+          "रोगाणुरोधी",
+          "सूजनरोधी",
+          "कसैला"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार पाचन विकार, बढ़ावा देना gut health, और managing मधुमेह.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन समस्याएं, respiratory conditions, और के रूप मेंn antimicrobial agent.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, managing मधुमेह, और बढ़ावा देना समग्र स्वास्थ्य."
+        },
+        "part_used": "Fruits, Leaves, Bark"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "मार्मेलोसिन",
+          "Aegeline",
+          "टैनिन",
+          "पेक्टिन"
+        ],
+        "health_benefits": [
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है constipation.",
+          "के रूप में कार्य करता है a प्राकृतिक रोगाणुरोधी और सूजनरोधी agent.",
+          "Helps manage blood sugar levels और बढ़ावा देता है gut health."
+        ],
+        "dosage_forms": [
+          "Fruit pulp",
+          "पाउडर",
+          "कैप्सूल",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT050",
+      "scientific_name": "Momordica charantia",
+      "common_names": [
+        "करेला",
+        "करेला"
+      ],
+      "family": "Cucurbitaceae",
+      "genus": "Momordica",
+      "description": {
+        "size": "Vine can grow up to 5 मीटर (16 फीट) in length."
+      },
+      "habitat_distribution": {
+        "native_region": "India and Southeast Asia, now widely cultivated in tropical and subtropical regions worldwide.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "Antidiabetic",
+          "पाचन सहायक",
+          "सूजनरोधी",
+          "एंटीऑक्सीडेंट"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है managing मधुमेह, में सुधार digestion, और बढ़ावा देना यकृत स्वास्थ्य.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है मधुमेह, पाचन विकार, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है managing रक्त शर्करा levels, में सुधार digestion, और बढ़ावा देना समग्र स्वास्थ्य."
+        },
+        "part_used": "Fruits, Leaves"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "मोमोर्डिसिन",
+          "चरैंटिन",
+          "Vicine",
+          "Polypeptide-p"
+        ],
+        "health_benefits": [
+          "Helps manage blood sugar levels और समर्थन करता है यकृत स्वास्थ्य.",
+          "बढ़ावा देता है पाचन स्वास्थ्य और कम करता है सूजन.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और सूजनरोधी agent."
+        ],
+        "dosage_forms": [
+          "रस",
+          "पाउडर",
+          "कैप्सूल",
+          "Leaves"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT051",
+      "scientific_name": "Sida cordifolia",
+      "common_names": [
+        "बला",
+        "खरैटी",
+        "Country-mallow"
+      ],
+      "family": "Malvaceae",
+      "genus": "Sida",
+      "description": {
+        "size": " 1-2 मीटर (3-6 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India and tropical regions worldwide.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "सूजनरोधी",
+          "दर्द निवारक",
+          "टॉनिक",
+          "एंटीऑक्सीडेंट"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार सूजन, दर्द, और के रूप में सामान्य टॉनिक.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है श्वसन समस्याएं, joint दर्द, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है कम करना सूजन, relieving दर्द, और बढ़ावा देना समग्र स्वास्थ्य."
+        },
+        "part_used": "Roots, Leaves, Seeds"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "इफेड्रिन",
+          "सैपोनिन",
+          "फ्लेवोनोइड्स",
+          "Steroids"
+        ],
+        "health_benefits": [
+          "कम करता है सूजन और प्रदान करता है analgesic effects.",
+          "के रूप में कार्य करता है a प्राकृतिक tonic और समर्थन करता है overall health.",
+          "बढ़ावा देता है श्वसन स्वास्थ्य और कम करता है joint pain."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "तेल",
+          "कैप्सूल",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT052",
+      "scientific_name": "Commiphora wightii",
+      "common_names": [
+        "गुग्गुल",
+        "गुग्गुल"
+      ],
+      "family": "Burseraceae",
+      "genus": "Commiphora",
+      "description": {
+        "size": " 3-5 मीटर (10-16 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India, Pakistan, and the Arabian Peninsula.",
+        "preferred_climate": "शुष्क to semi-शुष्क जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or पथरीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "सूजनरोधी",
+          "Hypolipidemic",
+          "एंटीऑक्सीडेंट",
+          "विषहरण"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार arthritis, managing cholesterol levels, और detoxifying the body.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है inflammatory conditions, high cholesterol, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है कम करना सूजन, managing lipid levels, और बढ़ावा देना समग्र स्वास्थ्य."
+        },
+        "part_used": "गोंद राल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "गुग्गुलस्टेरोन",
+          "फ्लेवोनोइड्स",
+          "Sterols",
+          "Essential oils"
+        ],
+        "health_benefits": [
+          "कम करता है सूजन और समर्थन करता है joint health.",
+          "Helps manage cholesterol levels और बढ़ावा देता है cardiovascular health.",
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और detoxifying agent."
+        ],
+        "dosage_forms": [
+          "पाउडर",
+          "कैप्सूल",
+          "टिंचर",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT053",
+      "scientific_name": "Aloe barbadensis miller",
+      "common_names": [
+        "Aloe Vera"
+      ],
+      "family": "Asphodelaceae",
+      "genus": "Aloe",
+      "description": {
+        "size": " 60-100 सेमी (2-3 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "North Africa, now widely cultivated in tropical and subtropical regions worldwide.",
+        "preferred_climate": "शुष्क to semi-शुष्क जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or पथरीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "Skin healing",
+          "सूजनरोधी",
+          "नमी प्रदान करने वाला",
+          "पाचन सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार त्वचा की स्थिति, बढ़ावा देना घाव भरना, और supporting पाचन स्वास्थ्य.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है त्वचा विकार, पाचन समस्याएं, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार त्वचा स्वास्थ्य, बढ़ावा देना घाव भरना, और supporting digestion."
+        },
+        "part_used": "पत्तियाँ (जेल)"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "एलोइन",
+          "एलो-इमोडिन",
+          "पॉलीसेकेराइड्स",
+          "Glycoproteins"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है घाव भरना और शांत करता है skin irritation.",
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है constipation.",
+          "के रूप में कार्य करता है a प्राकृतिक moisturizer और सूजनरोधी agent."
+        ],
+        "dosage_forms": [
+          "जेल",
+          "रस",
+          "कैप्सूल",
+          "क्रीम"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT054",
+      "scientific_name": "Cinnamomum verum",
+      "common_names": [
+        "दालचीनी",
+        "असली दालचीनी"
+      ],
+      "family": "Lauraceae",
+      "genus": "Cinnamomum",
+      "description": {
+        "size": " 10-15 मीटर (33-50 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "Sri Lanka and southern India, now widely cultivated in tropical regions worldwide.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "एंटीऑक्सीडेंट",
+          "सूजनरोधी",
+          "रोगाणुरोधी",
+          "पाचन सहायक"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार पाचन विकार, कम करना सूजन, और बढ़ावा देना समग्र स्वास्थ्य.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है पाचन समस्याएं, respiratory conditions, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार digestion, कम करना सूजन, और supporting श्वसन स्वास्थ्य."
+        },
+        "part_used": "छाल"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "सिनामाल्डिहाइड",
+          "यूजेनॉल",
+          "Cinnamic acid",
+          "Coumarin"
+        ],
+        "health_benefits": [
+          "के रूप में कार्य करता है a प्राकृतिक एंटीऑक्सीडेंट और सूजनरोधी agent.",
+          "समर्थन करता है पाचन स्वास्थ्य और से राहत देता है indigestion.",
+          "प्रदान करता है रोगाणुरोधी और antifungal लाभ."
+        ],
+        "dosage_forms": [
+          "Bark",
+          "पाउडर",
+          "तेल",
+          "कैप्सूल"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT055",
+      "scientific_name": "Cinnamomum camphora",
+      "common_names": [
+        "कपूर",
+        "Camphor Tree"
+      ],
+      "family": "Lauraceae",
+      "genus": "Cinnamomum",
+      "description": {
+        "size": " 20-30 मीटर (65-100 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "China, Japan, and Taiwan, now widely cultivated in tropical and subtropical regions worldwide.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, दोमट or रेतीली मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "एंटीसेप्टिक",
+          "सूजनरोधी",
+          "दर्द निवारक",
+          "Decongestant"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार श्वसन समस्याएं, relieving दर्द, और के रूप मेंn antiseptic.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है respiratory conditions, त्वचा विकार, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार श्वसन स्वास्थ्य, कम करना दर्द, और बढ़ावा देना overall well-being."
+        },
+        "part_used": "Wood, Leaves"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "कपूर",
+          "सिनेओल",
+          "लिनालूल",
+          "Safrole"
+        ],
+        "health_benefits": [
+          "के रूप में कार्य करता है a प्राकृतिक antiseptic और सूजनरोधी agent.",
+          "समर्थन करता है श्वसन स्वास्थ्य और से राहत देता है congestion.",
+          "प्रदान करता है analgesic और pain-relieving लाभ."
+        ],
+        "dosage_forms": [
+          "तेल",
+          "पाउडर",
+          "गोलियाँ",
+          "कैप्सूल"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    },
+    {
+      "plant_id": "PLT057",
+      "scientific_name": "Adhatoda vasica",
+      "common_names": [
+        "अडूसा",
+        "वासा"
+      ],
+      "family": "Acanthaceae",
+      "genus": "Adhatoda",
+      "description": {
+        "size": " 2-3 मीटर (6-10 फीट) ऊंचाई तक बढ़ता है."
+      },
+      "habitat_distribution": {
+        "native_region": "India and Southeast Asia.",
+        "preferred_climate": "उष्णकटिबंधीय और subउष्णकटिबंधीय जलवायु अच्छी जल निकासी वाली मिट्टी के साथ.",
+        "soil_requirements": "अच्छी जल निकासी वाली, रेतीली or दोमट मिट्टी.",
+        "sunlight_needs": "पूर्ण धूप से आंशिक छाया."
+      },
+      "medicinal_uses": {
+        "therapeutic_properties": [
+          "कफ निस्सारक",
+          "Bronchodilator",
+          "सूजनरोधी",
+          "रोगाणुरोधी"
+        ],
+        "applications_in_ayush": {
+          "ayurveda": "के लिए प्रयोग किया जाता है का उपचार श्वसन समस्याएं, such as खांसी और दमा, और कम करना सूजन.",
+          "unani": "के उपचार के लिए प्रयोग किया जाता है respiratory conditions, त्वचा विकार, और के रूप में सामान्य टॉनिक.",
+          "siddha": "के लिए प्रयोग किया जाता है में सुधार श्वसन स्वास्थ्य, कम करना सूजन, और बढ़ावा देना overall well-being."
+        },
+        "part_used": "Leaves, Flowers, Roots"
+      },
+      "phytochemistry": {
+        "active_compounds": [
+          "वासिसिन",
+          "वासिसिनोन",
+          "Essential oils",
+          "एल्कलॉइड्स"
+        ],
+        "health_benefits": [
+          "बढ़ावा देता है श्वसन स्वास्थ्य और से राहत देता है cough.",
+          "के रूप में कार्य करता है a प्राकृतिक bronchodilator और सूजनरोधी agent.",
+          "प्रदान करता है रोगाणुरोधी और expectorant लाभ."
+        ],
+        "dosage_forms": [
+          "रस",
+          "पाउडर",
+          "कैप्सूल",
+          "काढ़ा"
+        ]
+      },
+      "image": "NOT AVAILABLE"
+    }
+  ]
+}
